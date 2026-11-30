@@ -1,10 +1,11 @@
 {
-  "last_updated": "2026-11-29T04:58:57.974899",
+  "last_updated": "2026-11-30T05:38:41.286911",
   "collections": [
     {
       "bin_color": "Black Bin",
       "next_collections": [
-        "30 Nov 2026"
+        "30 Nov 2026",
+        "14 Dec 2026"
       ],
       "bin_type": "Non-recyclable waste"
     },
@@ -23,5 +24,5 @@
       "bin_type": "Paper and card. Click here for more information about Sheffield's larger blue bin rollout"
     }
   ],
-  "next_color": "#0a0a0a"
+  "next_color": "#6b3c31"
 }
